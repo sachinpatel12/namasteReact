@@ -1,0 +1,9 @@
+<svg width="400" height="260" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="260" rx="24" fill="#fdf2f8"/>
+  <path d="M126 122c0-24 20-44 44-44h60c24 0 44 20 44 44v20H126z" fill="#fb923c"/>
+  <ellipse cx="200" cy="122" rx="90" ry="56" fill="#fde68a"/>
+  <ellipse cx="174" cy="118" rx="24" ry="18" fill="#fef3c7"/>
+  <ellipse cx="226" cy="118" rx="24" ry="18" fill="#fef3c7"/>
+  <path d="M142 178c18 22 38 32 58 32s40-10 58-32" stroke="#be185d" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <text x="200" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#9d174d">Sundae</text>
+</svg>

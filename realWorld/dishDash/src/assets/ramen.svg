@@ -1,0 +1,11 @@
+<svg width="400" height="260" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="260" rx="24" fill="#fff7ed"/>
+  <rect x="112" y="92" width="176" height="104" rx="20" fill="#fb923c"/>
+  <rect x="126" y="78" width="148" height="26" rx="13" fill="#f59e0b"/>
+  <path d="M142 120h116" stroke="#fff7ed" stroke-width="10" stroke-linecap="round"/>
+  <path d="M144 150h112" stroke="#fff7ed" stroke-width="10" stroke-linecap="round"/>
+  <path d="M142 180h112" stroke="#fff7ed" stroke-width="10" stroke-linecap="round"/>
+  <path d="M146 96c12-18 26-26 44-30" stroke="#7c2d12" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M226 96c16-18 30-26 44-30" stroke="#7c2d12" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <text x="200" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#7c2d12">Ramen</text>
+</svg>

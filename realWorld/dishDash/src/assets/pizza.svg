@@ -1,0 +1,11 @@
+<svg width="400" height="260" viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="260" rx="24" fill="#fff7ed"/>
+  <circle cx="200" cy="130" r="92" fill="#f97316"/>
+  <circle cx="200" cy="130" r="72" fill="#facc15"/>
+  <circle cx="200" cy="130" r="56" fill="#dc2626"/>
+  <path d="M135 95 L152 118 L170 107 L185 136 L212 122 L232 147 L255 126 L270 144" stroke="#7c2d12" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="160" cy="112" r="8" fill="#fff"/>
+  <circle cx="230" cy="150" r="8" fill="#fff"/>
+  <circle cx="200" cy="102" r="8" fill="#fff"/>
+  <text x="200" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#7c2d12">Pizza</text>
+</svg>

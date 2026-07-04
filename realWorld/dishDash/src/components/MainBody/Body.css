@@ -1,0 +1,18 @@
+.body-container {
+  padding: 20px 24px;
+  flex: 1;
+  background: #fffaf7;
+}
+
+.body-container h2 {
+  margin-bottom: 16px;
+  font-size: 24px;
+  color: #222;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}

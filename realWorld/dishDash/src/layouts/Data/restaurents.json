@@ -1,0 +1,1247 @@
+ [
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "733937",
+            "name": "Rollsking",
+            "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/3/28/b2dbffc6-5255-4506-849f-ca12c344958a_733937.jpg",
+            "locality": "Apple ghar Soc",
+            "areaName": "Kharadi",
+            "costForTwo": "₹500 for two",
+            "cuisines": [
+                "Rolls & Wraps",
+                "Fast Food",
+                "Snacks",
+                "Beverages",
+                "North Indian"
+            ],
+            "avgRating": 4.1,
+            "parentId": "4697",
+            "avgRatingString": "4.1",
+            "totalRatingsString": "1.8K+",
+            "sla": {
+                "deliveryTime": 54,
+                "lastMileTravel": 11.9,
+                "serviceability": "SERVICEABLE",
+                "slaString": "50-60 mins",
+                "lastMileTravelString": "11.9 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 08:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "ITEMS",
+                "subHeader": "AT ₹95"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/rollsking-apple-ghar-soc-kharadi-rest733937",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "257268",
+            "name": "Wow! Momo",
+            "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/6/25/4e938582-ae7b-42d9-86a6-63efead893c5_257268.JPG",
+            "locality": "Wanowrie",
+            "areaName": "Wanowrie",
+            "costForTwo": "₹300 for two",
+            "cuisines": [
+                "Momos",
+                "Chinese",
+                "fastfood",
+                "Asian",
+                "Beverages"
+            ],
+            "avgRating": 4.1,
+            "parentId": "1776",
+            "avgRatingString": "4.1",
+            "totalRatingsString": "1.3K+",
+            "sla": {
+                "deliveryTime": 55,
+                "lastMileTravel": 6.2,
+                "serviceability": "SERVICEABLE",
+                "slaString": "50-60 mins",
+                "lastMileTravelString": "6.2 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 03:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "ITEMS",
+                "subHeader": "AT ₹69"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "4.1",
+                    "ratingCount": "126"
+                },
+                "source": "GOOGLE",
+                "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/wow-momo-wanowrie-rest257268",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "347069",
+            "name": "Fried Chicken Destination",
+            "cloudinaryImageId": "olrud2iyqeqt5gjibsbc",
+            "locality": "Cantonment Board, Pune",
+            "areaName": "Camp",
+            "costForTwo": "₹200 for two",
+            "cuisines": [
+                "Burgers",
+                "American",
+                "Snacks",
+                "Fast Food"
+            ],
+            "avgRating": 4.1,
+            "parentId": "245841",
+            "avgRatingString": "4.1",
+            "totalRatingsString": "7.3K+",
+            "sla": {
+                "deliveryTime": 41,
+                "lastMileTravel": 2.5,
+                "serviceability": "SERVICEABLE",
+                "slaString": "40-50 mins",
+                "lastMileTravelString": "2.5 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 05:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "60% OFF",
+                "subHeader": "UPTO ₹120"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/fried-chicken-destination-cantonment-board-camp-rest347069",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "1059232",
+            "name": "Charcoal Eats - Biryani & Beyond",
+            "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/6/6/a4496fca-1ecf-4423-b202-bbb338c2f482_1059232.jpg",
+            "locality": "Magarpatta",
+            "areaName": "Magarpatta",
+            "costForTwo": "₹500 for two",
+            "cuisines": [
+                "Biryani",
+                "Kebabs",
+                "North Indian"
+            ],
+            "avgRating": 4.2,
+            "parentId": "5338",
+            "avgRatingString": "4.2",
+            "totalRatingsString": "500",
+            "sla": {
+                "deliveryTime": 43,
+                "lastMileTravel": 6.3,
+                "serviceability": "SERVICEABLE",
+                "slaString": "40-45 mins",
+                "lastMileTravelString": "6.3 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 04:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "70% OFF",
+                "subHeader": "UPTO ₹140"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/charcoal-eats-biryani-and-beyond-magarpatta-rest1059232",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "741458",
+            "name": "Rolling Fresh",
+            "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/6/28/c3453e31-3291-4444-84a4-eb11681eb6d8_741458.JPG",
+            "locality": "Kharadi",
+            "areaName": "Kharadi",
+            "costForTwo": "₹250 for two",
+            "cuisines": [
+                "Rolls & Wraps",
+                "Fast Food",
+                "Snacks",
+                "Beverages",
+                "North Indian"
+            ],
+            "avgRating": 4.1,
+            "parentId": "386931",
+            "avgRatingString": "4.1",
+            "totalRatingsString": "1.0K+",
+            "sla": {
+                "deliveryTime": 56,
+                "lastMileTravel": 11.9,
+                "serviceability": "SERVICEABLE",
+                "slaString": "55-65 mins",
+                "lastMileTravelString": "11.9 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 08:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "ITEMS",
+                "subHeader": "AT ₹89"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/rolling-fresh-kharadi-rest741458",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "1315932",
+            "name": "Louis Burger",
+            "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/1/25/adb4c222-413c-4bd0-b718-af1558b132ef_1315932.jpg",
+            "locality": "GHORPADI",
+            "areaName": "BT KAWADE ROAD",
+            "costForTwo": "₹600 for two",
+            "cuisines": [
+                "Burgers",
+                "American",
+                "Fast Food"
+            ],
+            "avgRating": 3.9,
+            "parentId": "22485",
+            "avgRatingString": "3.9",
+            "totalRatingsString": "175",
+            "sla": {
+                "deliveryTime": 47,
+                "lastMileTravel": 5.7,
+                "serviceability": "SERVICEABLE",
+                "slaString": "45-50 mins",
+                "lastMileTravelString": "5.7 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 04:00:00",
+                "opened": true
+            },
+            "badges": {
+                "imageBadges": [
+                    {
+                        "imageId": "newg.png",
+                        "description": "Premium gourmet restaurant offering an elevated, high-quality food experience."
+                    }
+                ]
+            },
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {
+                        "badgeObject": [
+                            {
+                                "attributes": {
+                                    "description": "Premium gourmet restaurant offering an elevated, high-quality food experience.",
+                                    "imageId": "newg.png",
+                                    "theme": ""
+                                }
+                            }
+                        ]
+                    },
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "ITEMS",
+                "subHeader": "AT ₹549"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "isNewlyOnboarded": true,
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/louis-burger-ghorpadi-bt-kawade-road-rest1315932",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "1048493",
+            "name": "Big Loaf Sandwich",
+            "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2025/2/20/0c741366-58a4-43e9-b35c-e82f326a6db7_1048493.jpg",
+            "locality": "Magarpatta",
+            "areaName": "Magarpatta",
+            "costForTwo": "₹300 for two",
+            "cuisines": [
+                "Chinese"
+            ],
+            "avgRating": 3,
+            "parentId": "352207",
+            "avgRatingString": "3.0",
+            "totalRatingsString": "67",
+            "sla": {
+                "deliveryTime": 57,
+                "lastMileTravel": 8,
+                "serviceability": "SERVICEABLE",
+                "slaString": "55-65 mins",
+                "lastMileTravelString": "8.0 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 06:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "70% OFF",
+                "subHeader": "UPTO ₹140"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/big-loaf-sandwich-magarpatta-rest1048493",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "822500",
+            "name": "Sandwich Monkey",
+            "cloudinaryImageId": "5c1f0f1e89d75dbc2260bea52ac8c56c",
+            "locality": "Magarpatta",
+            "areaName": "Magarpatta",
+            "costForTwo": "₹150 for two",
+            "cuisines": [
+                "Fast Food",
+                "Snacks"
+            ],
+            "avgRating": 3.2,
+            "parentId": "490551",
+            "avgRatingString": "3.2",
+            "totalRatingsString": "471",
+            "sla": {
+                "deliveryTime": 57,
+                "lastMileTravel": 8,
+                "serviceability": "SERVICEABLE",
+                "slaString": "55-65 mins",
+                "lastMileTravelString": "8.0 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 06:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "70% OFF",
+                "subHeader": "UPTO ₹140"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/sandwich-monkey-magarpatta-rest822500",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "11181",
+            "name": "Apna Punjab",
+            "cloudinaryImageId": "hzn6pp3knfahfphywcqr",
+            "locality": "Amanora Town",
+            "areaName": "Magarpatta City",
+            "costForTwo": "₹300 for two",
+            "cuisines": [
+                "North Indian",
+                "Punjabi",
+                "Chinese",
+                "Tandoor",
+                "Biryani",
+                "Thalis",
+                "Street Food"
+            ],
+            "avgRating": 4.2,
+            "parentId": "63",
+            "avgRatingString": "4.2",
+            "totalRatingsString": "67K+",
+            "sla": {
+                "deliveryTime": 55,
+                "lastMileTravel": 10.1,
+                "serviceability": "SERVICEABLE",
+                "slaString": "55-65 mins",
+                "lastMileTravelString": "10.1 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 03:00:00",
+                "opened": true
+            },
+            "badges": {
+                "imageBadges": [
+                    {
+                        "imageId": "brand_cards/Badges%202026/26_Best%20in%20North%20Indian2026.png",
+                        "description": "Top-rated for North Indian, based on user votes."
+                    }
+                ]
+            },
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {
+                        "badgeObject": [
+                            {
+                                "attributes": {
+                                    "description": "Top-rated for North Indian, based on user votes.",
+                                    "imageId": "brand_cards/Badges%202026/26_Best%20in%20North%20Indian2026.png",
+                                    "theme": ""
+                                }
+                            }
+                        ]
+                    },
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "ITEMS",
+                "subHeader": "AT ₹149"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "3.7",
+                    "ratingCount": "925"
+                },
+                "source": "GOOGLE",
+                "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/apna-punjab-amanora-town-magarpatta-city-rest11181",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "306555",
+            "name": "Chinese Culture",
+            "cloudinaryImageId": "na6gu6toagn7qtqnqmdn",
+            "locality": "Magarpatta",
+            "areaName": "Magarpatta",
+            "costForTwo": "₹300 for two",
+            "cuisines": [
+                "Chinese",
+                "Fast Food",
+                "Asian"
+            ],
+            "avgRating": 3.3,
+            "parentId": "13516",
+            "avgRatingString": "3.3",
+            "totalRatingsString": "3.6K+",
+            "sla": {
+                "deliveryTime": 54,
+                "lastMileTravel": 8,
+                "serviceability": "SERVICEABLE",
+                "slaString": "50-60 mins",
+                "lastMileTravelString": "8.0 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 06:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "70% OFF",
+                "subHeader": "UPTO ₹140"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/chinese-culture-magarpatta-rest306555",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "865194",
+            "name": "Shanghai Chef Chinese",
+            "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2024/4/2/78b04772-2d7d-468f-9605-03689c9acbcb_865194.jpg",
+            "locality": "Magarpatta",
+            "areaName": "Magarpatta",
+            "costForTwo": "₹150 for two",
+            "cuisines": [
+                "fastfood",
+                "Street Food"
+            ],
+            "avgRating": 3.2,
+            "parentId": "335174",
+            "avgRatingString": "3.2",
+            "totalRatingsString": "209",
+            "sla": {
+                "deliveryTime": 50,
+                "lastMileTravel": 7.9,
+                "serviceability": "SERVICEABLE",
+                "slaString": "50-60 mins",
+                "lastMileTravelString": "7.9 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 06:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "70% OFF",
+                "subHeader": "UPTO ₹140"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/shanghai-chef-chinese-magarpatta-rest865194",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "679698",
+            "name": "Call Me Noodles",
+            "cloudinaryImageId": "2268b1e3b198e7810435c598e1916bf6",
+            "locality": "Magarpatta",
+            "areaName": "Magarpatta",
+            "costForTwo": "₹150 for two",
+            "cuisines": [
+                "Fast Food",
+                "Tibetan"
+            ],
+            "avgRating": 3,
+            "parentId": "406270",
+            "avgRatingString": "3.0",
+            "totalRatingsString": "400",
+            "sla": {
+                "deliveryTime": 54,
+                "lastMileTravel": 8,
+                "serviceability": "SERVICEABLE",
+                "slaString": "50-60 mins",
+                "lastMileTravelString": "8.0 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 06:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "70% OFF",
+                "subHeader": "UPTO ₹140"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/call-me-noodles-magarpatta-rest679698",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "43817",
+            "name": "Mad Momos",
+            "cloudinaryImageId": "xokqsyo7ueaog9h9jghu",
+            "locality": "Magarpatta",
+            "areaName": "Magarpatta",
+            "costForTwo": "₹200 for two",
+            "cuisines": [
+                "Chinese",
+                "Tibetan",
+                "Nepalese",
+                "Pizzas",
+                "Snacks",
+                "Beverages"
+            ],
+            "avgRating": 3.5,
+            "parentId": "610",
+            "avgRatingString": "3.5",
+            "totalRatingsString": "12K+",
+            "sla": {
+                "deliveryTime": 58,
+                "lastMileTravel": 8,
+                "serviceability": "SERVICEABLE",
+                "slaString": "55-65 mins",
+                "lastMileTravelString": "8.0 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 06:00:00",
+                "opened": true
+            },
+            "badges": {
+                "imageBadges": [
+                    {
+                        "imageId": "brand_cards/Badges%202026/46_Best%20in%20Chinese2026.png",
+                        "description": "Top-rated for Chinese, based on user votes."
+                    }
+                ]
+            },
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {
+                        "badgeObject": [
+                            {
+                                "attributes": {
+                                    "description": "Top-rated for Chinese, based on user votes.",
+                                    "imageId": "brand_cards/Badges%202026/46_Best%20in%20Chinese2026.png",
+                                    "theme": ""
+                                }
+                            }
+                        ]
+                    },
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "70% OFF",
+                "subHeader": "UPTO ₹140"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/mad-momos-magarpatta-rest43817",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "16529",
+            "name": "Cafe Arabia",
+            "cloudinaryImageId": "uqjayjbqy5salcx5qp90",
+            "locality": "Namdev Nagar",
+            "areaName": "Kharadi",
+            "costForTwo": "₹400 for two",
+            "cuisines": [
+                "shawarma",
+                "Rolls & Wraps",
+                "Lebanese",
+                "Middle Eastern",
+                "Arabian",
+                "Salad",
+                "Fast Food",
+                "healthy",
+                "Mediterranean"
+            ],
+            "avgRating": 4.4,
+            "parentId": "177",
+            "avgRatingString": "4.4",
+            "totalRatingsString": "9.5K+",
+            "sla": {
+                "deliveryTime": 53,
+                "lastMileTravel": 11.9,
+                "serviceability": "SERVICEABLE",
+                "slaString": "50-60 mins",
+                "lastMileTravelString": "11.9 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 02:45:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "₹200 OFF",
+                "subHeader": "ABOVE ₹699",
+                "discountTag": "FLAT DEAL"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/cafe-arabia-namdev-nagar-kharadi-rest16529",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    },
+    {
+        "@type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+        "info": {
+            "id": "657154",
+            "name": "Kurkure Momo Factory",
+            "cloudinaryImageId": "06706941c5dd4fd2ab66a2c74837e7e2",
+            "locality": "Magarpatta",
+            "areaName": "Magarpatta",
+            "costForTwo": "₹250 for two",
+            "cuisines": [
+                "Tibetan",
+                "Fast Food",
+                "Asian",
+                "Chinese"
+            ],
+            "avgRating": 3.7,
+            "parentId": "394905",
+            "avgRatingString": "3.7",
+            "totalRatingsString": "154",
+            "sla": {
+                "deliveryTime": 51,
+                "lastMileTravel": 7.9,
+                "serviceability": "SERVICEABLE",
+                "slaString": "50-60 mins",
+                "lastMileTravelString": "7.9 km",
+                "iconType": "ICON_TYPE_EMPTY"
+            },
+            "availability": {
+                "nextCloseTime": "2026-07-05 06:00:00",
+                "opened": true
+            },
+            "badges": {},
+            "isOpen": true,
+            "type": "F",
+            "badgesV2": {
+                "entityBadges": {
+                    "imageBased": {},
+                    "textBased": {},
+                    "textExtendedBadges": {}
+                }
+            },
+            "aggregatedDiscountInfoV3": {
+                "header": "70% OFF",
+                "subHeader": "UPTO ₹140"
+            },
+            "orderabilityCommunication": {
+                "title": {},
+                "subTitle": {},
+                "message": {},
+                "customIcon": {}
+            },
+            "differentiatedUi": {
+                "displayType": "ADS_UI_DISPLAY_TYPE_ENUM_DEFAULT",
+                "differentiatedUiMediaDetails": {
+                    "mediaType": "ADS_MEDIA_ENUM_IMAGE",
+                    "lottie": {},
+                    "video": {}
+                }
+            },
+            "reviewsSummary": {},
+            "displayType": "RESTAURANT_DISPLAY_TYPE_DEFAULT",
+            "restaurantOfferPresentationInfo": {},
+            "externalRatings": {
+                "aggregatedRating": {
+                    "rating": "--"
+                }
+            },
+            "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY"
+        },
+        "analytics": {
+            "context": "seo-data-64315f9b-3e85-4f0f-ad26-695498569565"
+        },
+        "cta": {
+            "link": "https://www.swiggy.com/city/pune/kurkure-momo-factory-magarpatta-rest657154",
+            "text": "RESTAURANT_MENU",
+            "type": "WEBLINK"
+        },
+        "widgetId": "collectionV5RestaurantListWidget_SimRestoRelevance_food_seo"
+    }
+]
